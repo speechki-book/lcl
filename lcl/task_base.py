@@ -1,7 +1,7 @@
 from datetime import datetime, timedelta, timezone
 from numbers import Real
 from threading import Thread
-from typing import Union, Callable, Optional, Any
+from typing import Any, Callable, Optional, Union
 
 from celery import Celery, Task
 from celery.app.task import ExceptionInfo
